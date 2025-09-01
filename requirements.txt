@@ -1,0 +1,10 @@
+requests
+pandas
+pyarrow
+SQLAlchemy
+pymysql
+pymongo
+matplotlib
+scikit-learn
+python-dotenv
+rich
